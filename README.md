@@ -156,4 +156,4 @@ Click **Bug report** in F12, then send `BepInEx/LogOutput.log` through a GitHub 
 
 ## Credits
 
-Mod by **PraED_TV** (PraED-lab). License: MIT.
+Mod by **PraED_LAB**. License: MIT.
