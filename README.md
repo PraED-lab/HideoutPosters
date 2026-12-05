@@ -150,7 +150,7 @@ Hideout Posters is a standalone mod made by one person, in my free time. I can't
 
 ## Bugs and feedback
 
-Click **Bug report** in F12, then send `BepInEx/LogOutput.log` through a GitHub issue, or in private on Discord: **PraED_tv**.
+Click **Bug report** in F12, then send `BepInEx/LogOutput.log` through a GitHub issue.
 
 ## Credits
 
