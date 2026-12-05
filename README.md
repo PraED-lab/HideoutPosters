@@ -30,6 +30,8 @@ If you used the previous version on the Forge (0.5.22), here is what is **gone**
 
 Everything else is still here, plus new features: show / hide posters at Ragman live, hide locked posters, a smoother poster window for big collections.
 
+> **To the player who reported FPS drops with 1,500+ images on the Forge:** thank you, everything you asked for is done. The poster window now stays smooth with very big collections, and locked posters can be hidden. Both have been tested in game in 0.7.6.
+
 ---
 
 ## Features
